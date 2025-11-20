@@ -1,0 +1,4 @@
+﻿P-3: Política de Viáticos y Reembolsos (v1.2)
+
+
+Límites Estándar de Gastos Diarios Esta política establece el límite máximo de gastos de alimentación y transporte para viajes de negocios que no están asociados a un proyecto especial. El límite estándar es de $50 USD por día. Cualquier variación a este monto debe estar documentada en el "Anexo de Excepciones por Código de Proyecto".

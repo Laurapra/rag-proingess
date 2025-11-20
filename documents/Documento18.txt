@@ -1,0 +1,4 @@
+﻿F-2: Orden de Compra OC-012
+
+
+Detalle de Compra Se aprueba la compra de 50 licencias de "Data Analytics Pro". Costo total de la orden: $75,000 USD. Proveedor: Tech Solutions Inc.

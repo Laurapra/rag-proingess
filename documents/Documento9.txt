@@ -1,0 +1,4 @@
+﻿C-5: Minuta de Retrospectiva - Proyecto 'Galileo'
+
+
+Análisis de Fallas de Rendimiento El problema de latencia ocurrido la semana pasada se rastreó a un bug conocido en la versión 3.4.1 del framework de desarrollo. Se recomienda migrar urgentemente.

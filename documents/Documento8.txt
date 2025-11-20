@@ -1,0 +1,4 @@
+﻿C-4: Anexo de Penalidades - ACME Corp
+
+
+Cláusula 5.2 - Penalización por Incumplimiento de SLA En caso de exceder el tiempo de respuesta definido para los incidentes P1, se aplicará una penalización económica de $1,000 USD por cada hora de retraso en la mitigación.

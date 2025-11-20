@@ -1,0 +1,4 @@
+﻿H-3: Guía de Bienvenida - Equipo de IA
+
+
+Inducción Obligatoria Los nuevos miembros del equipo de Inteligencia Artificial (IA) deben completar el curso "Introducción a Vector Stores" dentro de sus primeros 30 días de trabajo.
