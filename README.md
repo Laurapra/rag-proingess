@@ -11,7 +11,7 @@
 
 ## 📺 Video de Demostración
 
-🎥 **[Ver Video Demostración (5 min)]** *(Agregar link después de subir)*
+🎥 **[Ver Video Demostración (5 min)]** *(https://drive.google.com/file/d/11otcnMw9uKfZGSdCjpb1RYCVc_N2NTdF/view?usp=sharing)*
 
 ---
 
@@ -106,11 +106,6 @@ Para la aprobación del teletrabajo se requiere:
 #### Consulta Directa
 ```bash
 python cli.py query "¿Cuál es el presupuesto de licencias para 2025?" --sources
-```
-
-#### Ver Estadísticas
-```bash
-python cli.py stats
 ```
 
 ---
